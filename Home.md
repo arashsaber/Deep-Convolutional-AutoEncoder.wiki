@@ -2,6 +2,7 @@
 
 Let me emphasize that this is not a tutorial on convolutional-autoencoder and how it works, but only on its implementation by tensorflow. I think there is no lack of materials on the details of convolutional neural networks in the web. Further, the tutorail is aimed at general users and I emphasized the simplicity and readability of the code.
 
+
 ## Package and data import 
 Like any other python program we start by importing the required packages:
 
