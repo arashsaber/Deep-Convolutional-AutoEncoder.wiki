@@ -80,7 +80,7 @@ Apparently, to have a neural network, we need layers. Here I first define some g
 ### Deconvolutional layer:
 The trick with convolutional-autoencoder comes down to the deconvolution layer which does the opposite of convolution. To many's surprise, that is nothing but transpose of convolution. Unfortunately, [tf.nn.conv2d_transpose](https://www.tensorflow.org/api_docs/python/tf/nn/conv2d_transpose) has a big flaw: the function requires the output shape in advance. This is a huge problem when you want to decide the batch size in future. Of course, there is a solution which I do not suggest. But if for some unknown reason you must use tf.nn.conv2d_transpose here is the solution:
 
-    def deconv2d(input, name, kshape, n_outputs, strides=[1, 1]):
+    def deconv2d(input, name, kshape, strides=[1, 1]):
         with tf.name_scope(name):
             W = tf.get_variable(name='w_' + name,
                                 shape=kshape,
