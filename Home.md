@@ -5,8 +5,6 @@ Let me emphasize that this is not a tutorial on convolutional-autoencoder and ho
 ## Package and data import 
 Like any other python program we start by importing the required packages:
 
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
-
     import numpy as np
     import matplotlib.pyplot as plt
     import tensorflow as tf
@@ -218,4 +216,10 @@ Finally, we are ready to see how the graph looks on the tensor board. For that, 
 
 and then open the url http://0.0.0.0:6006 in browser. If you have done everything as instructed, you will have something like this:
 
+<img src="https://github.com/arashsaber/Deep-Convolutional-AutoEncoder/blob/master/graph-run1.png" width="200">
 
+and if you click open the ConvAutoEncoder box, you will see your network cleanly arranged layer by layer in there:
+
+<img src="https://github.com/arashsaber/Deep-Convolutional-AutoEncoder/blob/master/graph-run2.png" width="150">
+
+Hope this was helpful.
