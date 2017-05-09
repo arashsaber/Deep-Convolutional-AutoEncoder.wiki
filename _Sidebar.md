@@ -2,7 +2,11 @@
 ##### [Package and data import](https://github.com/arashsaber/Deep-Convolutional-AutoEncoder/wiki#package-and-data-import)
 ##### [Defining the layers](https://github.com/arashsaber/Deep-Convolutional-AutoEncoder/wiki#defining-the-layers)
 * [Convolutional layer](https://github.com/arashsaber/Deep-Convolutional-AutoEncoder/wiki#convolutional-layer)
-
+* [Maxpooling layer](https://github.com/arashsaber/Deep-Convolutional-AutoEncoder/wiki#maxpooling-layer)
+* [Fully-connected layer](https://github.com/arashsaber/Deep-Convolutional-AutoEncoder/wiki#fully-connected-layer)
+* [Dropout layer](https://github.com/arashsaber/Deep-Convolutional-AutoEncoder/wiki#dropout-layer)
+* [Deconvolutional layer](https://github.com/arashsaber/Deep-Convolutional-AutoEncoder/wiki#deconvolutional-layer)
+* [Upsampling layer](https://github.com/arashsaber/Deep-Convolutional-AutoEncoder/wiki#upsampling-layer)
 ##### [Model](https://github.com/arashsaber/Deep-Convolutional-AutoEncoder/wiki#model)
 ##### [Training](https://github.com/arashsaber/Deep-Convolutional-AutoEncoder/wiki#training)
 ##### [Output](https://github.com/arashsaber/Deep-Convolutional-AutoEncoder/wiki#output)
